@@ -27,6 +27,8 @@ const META = {
   '04-ai-ui-and-art-pipeline.md': { no: '04', title: '让 AI 做界面与美术', kind: '界面' },
   '05-getting-resources-in-china.md': { no: '05', title: '在国内网络里搞到资源', kind: '资源' },
   '06-keeping-the-work.md': { no: '06', title: '把工作留下来的做法', kind: '留存' },
+  '07-learning-cad-with-ai.md': { no: '07', title: '用 AI 学 CAD', kind: 'CAD' },
+  '08-turning-lessons-into-skills.md': { no: '08', title: '把踩过的坑做成技能', kind: '技能' },
 };
 
 const items = [];
